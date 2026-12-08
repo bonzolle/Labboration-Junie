@@ -54,13 +54,18 @@ classDiagram
 Besvara följande för varje uppgift (1-4) du/ni hunnit med:
 
 Uppgift 1: AI kunde sluföra uppgiften på första försöket.
-- Testfallen är korrekta.
+- Testfallen är korrekta. Täckningen är rimlig och uppfyller kraven
 - Den följer resten av stilen i Jsoup
-- Den följer SOLID egenskaperna där det behövs.
-- Ingen krånglighet
+- Den följer SOLID egenskaperna där det behövs. Inga hjälpfunktioner eller tillstånd har gjorts publika i onödan.
+- Ingen krånglighet, Skulle kunna försöka få någon undantagshantering
 
 Uppgift 2:
 
+I kunde sluföra uppgiften på första försöket.
+- Testfallen är korrekta. Koden returnerar alla headings i ordningen de är skrivna
+- Den följer resten av stilen i Jsoup
+- Den följer SOLID egenskaperna där det behövs. Inga hjälpfunktioner eller tillstånd har gjorts publika i onödan.
+- Ingen krånglighet. Skulle kunna försöka få någon undantagshantering
 
 1. **Allmänt resultat**: Kunde agenten slutföra uppgiften? Behövdes det upprepade promptningar?
 2. **Korrekthet**: Är testfallen skrivna av agenten korrekta och tillräckliga?
@@ -70,6 +75,9 @@ Uppgift 2:
 
 ## Reflektion
 
-1. Var var AI:n till mest nytta, och var gjorde den mest fel?
+1. var AI:n till mest nytta, och var gjorde den mest fel?
+Den gjorde mest fel när den bytte språk varanan minut men själva koden var felfri utfrån de 2 tester som vi hade.
 2. Hur visste du att koden var rätt? Vad betydde testerna för det?
+Vi har inte läst in oss på klassernas nogrant men vi kollade koden/metoden och den ser övergripligt bra ut och följer våra direktiv väl. 
 3. Vad skulle du behöva kunna för att arbeta så här på ett jobb, som du inte kunde före kursen?
+Man skulle säkert behöva ha en lokal modell då de molnbaserad skickar och lagrar data någon annan stans vilket inte alltid är säkert. Samt så tränar AI tjänster på den säkerhetkritiska datan. Man skulle såklart också behöva tillåtelse från ens arbetsplats till att börja med någon 
