@@ -180,6 +180,18 @@ public class Element extends Node implements Iterable<Element> {
     }
 
     /**
+     * Get the heading level of this element, from {@code 1} for {@code h1} to {@code 6} for {@code h6}.
+     *
+     * @return the heading level, or {@code 0} if this element is not a heading
+     */
+    public int headingLevel() {
+        String name = normalName();
+        return name.length() == 2 && name.charAt(0) == 'h' && name.charAt(1) >= '1' && name.charAt(1) <= '6'
+            ? name.charAt(1) - '0'
+            : 0;
+    }
+
+    /**
      Test if this Element has the specified normalized name, and is in the specified namespace.
      * @param normalName a normalized element name (e.g. {@code div}).
      * @param namespace the namespace
